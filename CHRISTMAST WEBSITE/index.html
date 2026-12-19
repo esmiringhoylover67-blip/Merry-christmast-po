@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Giving 🎄</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071f16, #12472c, #09251a);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 55px 20px 30px;
+}
+
+header h1 {
+    color: #ffd76a;
+    font-size: clamp(35px, 8vw, 55px);
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #e4f5e8;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.card {
+    background: #fffdf5;
+    color: #16432c;
+    border-radius: 22px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 35px #0006;
+}
+
+.card h2 {
+    color: #bd2635;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.qr-area {
+    
+.qr-area {
+    margin: 25px auto;
+    width: 260px;
+    min-height: 300px;
+    border: 3px dashed #c6a54b;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #fff;
+    color: #777;
+    padding: 12px;
+}
+
+}
+
+.qr-area img {
+    
+.qr-area img {
+    width: 100%;
+    max-width: 220px;
+    max-height: 300px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 8px;
+}
+
+}
+
+.qr-placeholder {
+    font-size: 60px;
+}
+
+button {
+    border: none;
+    padding: 13px 22px;
+    border-radius: 30px;
+    background: #16834b;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #0b6135;
+}
+
+input {
+    margin: 15px;
+    max-width: 100%;
+}
+
+.gc {
+    font-weight: bold;
+    color: #167c48;
+    margin: 15px;
+}
+
+footer {
+    padding: 35px 15px;
+    color: #c5e6cf;
+    font-size: 13px;
+}
+
+.snow {
+    position: fixed;
+    top: -10px;
+    color: white;
+    pointer-events: none;
+    animation: fall linear infinite;
+    z-index: 10;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎄 Merry Christmas! 🎅</h1>
+    <p>
+        Season of Giving, Sharing and Spreading Love!<br>
+        Every little kindness makes Christmas brighter. ❤️
+    </p>
+</header>
+
+<div class="container">
+    <div class="card">
+
+        <h2>🎁 Christmas Giving</h2>
+
+        <p>
+            Want to share a little Christmas blessing?
+            You can send your gift through GCash.
+            Every amount is appreciated!
+        </p>
+
+        <h3 style="margin-top:25px;">💚 Scan to Send</h3>
+
+        <div class="qr-area">
+         
+<div class="qr-area">
+    <img
+     src="gcash.jpg"
+     alt="GCash QR Code"
+     style="display:block; width:100%;">
+
+    >
+</div>
+
+        </div>
+
+        <p>Scan this QR code using your GCash app.</p>
+
+        <p class="gc" id="gcashNumber">
+    GCash Number: 09925682117
+</p>
+        </p>
+
+        <button onclick="copyNumber()">
+            📋 Copy GCash Number
+        </button>
+
+        <p id="message" style="color:green;"></p>
+
+    </div>
+</div>
+
+<footer>
+    <h2>✨ Happy Holidays! ✨</h2>
+    <p>May your Christmas be filled with joy and blessings.</p>
+    <p style="margin-top:15px;">Made with ❤️ for Christmas 2026</p>
+</footer>
+
+<script>
+// SNOW ANIMATION
+for (let i = 0; i < 35; i++) {
+    let snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.animationDuration = (4 + Math.random() * 7) + "s";
+    snow.style.animationDelay = Math.random() * 5 + "s";
+    snow.style.fontSize = (10 + Math.random() * 15) + "px";
+    document.body.appendChild(snow);
+}
+
+// COPY GCASH NUMBER
+function copyNumber() {
+    let number = "09XXXXXXXXX";
+
+    navigator.clipboard.writeText(number).then(() => {
+        document.getElementById("message").innerText =
+            "GCash number copied! 🎄";
+    }).catch(() => {
+        document.getElementById("message").innerText =
+            "Please copy the number manually.";
+    });
+}
+</script>
+
+</body>
+</html>
